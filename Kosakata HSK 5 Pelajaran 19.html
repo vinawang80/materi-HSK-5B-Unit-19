@@ -1,0 +1,393 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Kosakata HSK 5 Pelajaran 19</title>
+<meta name="claude:search" content="Aplikasi latihan kosakata HSK 5 bagian bawah pelajaran 19 (tema masakan dan makanan) untuk siswa berbahasa Indonesia. Ada kartu belajar, kuis pilihan ganda, latihan mengetik pinyin, isian kalimat, dan daftar kata. Tampilan bersih dengan hanzi besar, mirip kartu hafalan atau flashcard.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Serif+SC:wght@600&display=swap">
+<style>
+/* Layout: sticky tab bar on top, one focused study card per view, narrow centered column. */
+:root{
+  --bg:#f6f6fa; --surface:#ffffff; --fg:#1d1f33; --muted:#62667f; --line:#dcdde9;
+  --ink:#32358a; --ink-soft:#e8e9f7; --seal:#b8322a; --good:#1c7a4a; --good-soft:#dff2e6; --bad:#b8322a; --bad-soft:#f8e1de; --warn-soft:#fbefd0;
+  --hz:"Noto Serif SC","Songti SC","SimSun",serif; --ui:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#13141f; --surface:#1c1e2e; --fg:#ebecf5; --muted:#9a9eb8; --line:#32344a;
+  --ink:#9ea1f0; --ink-soft:#292b4d; --seal:#e5675e; --good:#6fd39c; --good-soft:#1d3a2b; --bad:#ef8a82; --bad-soft:#412120; --warn-soft:#3d3520; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#13141f; --surface:#1c1e2e; --fg:#ebecf5; --muted:#9a9eb8; --line:#32344a;
+  --ink:#9ea1f0; --ink-soft:#292b4d; --seal:#e5675e; --good:#6fd39c; --good-soft:#1d3a2b; --bad:#ef8a82; --bad-soft:#412120; --warn-soft:#3d3520; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--ui);font-size:16px;line-height:1.5;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 48px}
+*{box-sizing:border-box}
+.wrap{max-width:720px;margin:0 auto}
+header{padding:28px 0 16px}
+header .eyebrow{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600}
+h1{font-family:var(--hz);font-size:clamp(26px,6vw,34px);margin:4px 0 6px;font-weight:600;text-wrap:balance;line-height:1.2}
+header p{margin:0;color:var(--muted);max-width:60ch}
+.prog{display:flex;align-items:center;gap:12px;margin-top:16px}
+.bar{flex:1;height:8px;background:var(--line);border-radius:4px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--ink);width:0;transition:width .3s}
+.prog span{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:4px;overflow-x:auto;margin:0 calc(-1*max(16px,env(safe-area-inset-left,0px)));padding:8px max(16px,env(safe-area-inset-left,0px))}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+nav button{flex:none;border:0;background:none;color:var(--muted);font:600 14px var(--ui);padding:9px 14px;border-radius:8px;cursor:pointer}
+nav button[aria-selected="true"]{background:var(--ink-soft);color:var(--ink)}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+main{padding-top:20px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.row.between{justify-content:space-between}
+label.f{font-size:13px;color:var(--muted);display:flex;flex-direction:column;gap:4px;min-width:0}
+select,input[type=text]{font:500 15px var(--ui);padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--fg);min-width:0;max-width:100%}
+.btn{font:600 15px var(--ui);padding:11px 18px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--fg);cursor:pointer}
+.btn.primary{background:var(--ink);border-color:var(--ink);color:var(--surface)}
+.btn.good{background:var(--good-soft);border-color:var(--good);color:var(--good)}
+.btn.bad{background:var(--bad-soft);border-color:var(--bad);color:var(--bad)}
+.btn:disabled{opacity:.5;cursor:default}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:24px 20px}
+.hz{font-family:var(--hz);font-weight:600}
+.flash{min-height:290px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:8px;cursor:pointer;user-select:none;width:100%;font:inherit;color:inherit}
+.flash .hz{font-size:clamp(48px,16vw,84px);line-height:1.15;overflow-wrap:anywhere}
+.flash .py{font-size:26px;color:var(--ink);font-weight:500}
+.flash .pos{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.04em;background:var(--ink-soft);color:var(--ink);padding:2px 8px;border-radius:99px}
+.flash .mean{font-size:20px;font-weight:500;max-width:30ch}
+.flash .hint{font-size:13px;color:var(--muted)}
+.count{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.gap{display:flex;flex-direction:column;gap:14px}
+.q-prompt{text-align:center;display:flex;flex-direction:column;gap:6px;align-items:center;padding-bottom:6px}
+.q-prompt .hz{font-size:clamp(40px,13vw,64px);line-height:1.15}
+.q-prompt .big{font-size:22px;font-weight:600;max-width:28ch}
+.q-prompt .small{font-size:13px;color:var(--muted)}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+@media(max-width:480px){.opts{grid-template-columns:1fr}}
+.opt{font:500 17px var(--ui);text-align:left;padding:14px;border-radius:10px;border:1.5px solid var(--line);background:var(--surface);color:var(--fg);cursor:pointer;min-width:0;overflow-wrap:anywhere}
+.opt.hz{font-size:26px;text-align:center;font-weight:600}
+.opt:hover:not(:disabled){border-color:var(--ink)}
+.opt.right{background:var(--good-soft);border-color:var(--good);color:var(--good)}
+.opt.wrong{background:var(--bad-soft);border-color:var(--bad);color:var(--bad)}
+.fb{min-height:48px;margin-top:12px;padding:10px 12px;border-radius:10px;font-size:15px}
+.fb.ok{background:var(--good-soft);color:var(--good)}
+.fb.no{background:var(--bad-soft);color:var(--bad)}
+.fb.mid{background:var(--warn-soft);color:var(--fg)}
+.fb b{font-weight:600}
+.score{font-size:clamp(44px,14vw,64px);font-weight:600;font-variant-numeric:tabular-nums;color:var(--ink);line-height:1}
+ul.plain{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.miss{display:flex;gap:12px;align-items:baseline;flex-wrap:wrap;padding:10px 12px;background:var(--bg);border-radius:8px}
+.miss .hz{font-size:24px}
+.miss span{min-width:0;overflow-wrap:anywhere}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chip{font:600 20px var(--hz);padding:8px 14px;border-radius:99px;border:1.5px solid var(--line);background:var(--surface);color:var(--fg);cursor:pointer}
+.chip.sel{border-color:var(--ink);background:var(--ink-soft);color:var(--ink)}
+.chip:disabled{opacity:.45}
+.sent{font-family:var(--hz);font-size:clamp(20px,5.4vw,24px);line-height:1.9;font-weight:600}
+.blank{display:inline-block;min-width:3.2em;border-bottom:2.5px solid var(--ink);text-align:center;color:var(--ink);padding:0 4px}
+.blank.right{color:var(--good);border-color:var(--good)}
+.blank.wrong{color:var(--bad);border-color:var(--bad)}
+.tr{font-size:15px;color:var(--muted);margin-top:8px}
+.sn{font-size:13px;font-weight:600;color:var(--muted);letter-spacing:.05em;text-transform:uppercase}
+table{border-collapse:collapse;width:100%;min-width:480px}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top;font-size:15px}
+th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);background:var(--bg)}
+tr:last-child td{border-bottom:0}
+td.h{font-family:var(--hz);font-size:22px;font-weight:600;white-space:nowrap}
+td.p{color:var(--ink);font-weight:500;white-space:nowrap}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--line)}
+.dot.on{background:var(--good)}
+.note{font-size:13px;color:var(--muted);margin-top:14px;max-width:62ch}
+.sp{height:14px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<div class="wrap">
+<header>
+  <div class="eyebrow">HSK 5 · 标准教程 5下 · Pelajaran 19</div>
+  <h1>词汇 Latihan kosakata</h1>
+  <p>Belajar dengan kartu, uji dengan kuis, lalu latih pinyin dan kalimat sampai semua kata terasa familiar.</p>
+  <div class="prog"><div class="bar"><i id="pbar"></i></div><span id="ptxt"></span></div>
+</header>
+<nav role="tablist" id="tabs">
+  <button role="tab" data-v="belajar">Kartu belajar</button>
+  <button role="tab" data-v="kuis">Kuis</button>
+  <button role="tab" data-v="pinyin">Ketik pinyin</button>
+  <button role="tab" data-v="kalimat">Isi kalimat</button>
+  <button role="tab" data-v="daftar">Daftar kata</button>
+</nav>
+<main id="app"></main>
+</div>
+
+<script>
+/* ---------- Data ---------- */
+var GROUPS=[
+ {id:"h1",name:"Halaman 1"},{id:"h2",name:"Halaman 2"},{id:"h3",name:"Halaman 3"},{id:"h4",name:"Halaman 4"},
+ {id:"h5",name:"Halaman 5"},{id:"h6",name:"Halaman 6"},{id:"h7",name:"Halaman 7"},{id:"ex",name:"Perluasan (饮食2)"}];
+var RAW=[
+ ["h1","家乡","jiā xiāng","n.","kampung halaman"],
+ ["h1","萝卜","luó bo","n.","lobak"],
+ ["h1","色彩","sè cǎi","n.","warna"],
+ ["h1","青","qīng","adj.","hijau kebiruan"],
+ ["h1","紫","zǐ","adj.","ungu"],
+ ["h1","赏心悦目","shǎng xīn yuè mù","idiom","sangat memukau, enak dipandang"],
+ ["h2","清淡","qīng dàn","adj.","ringan, tidak berminyak"],
+ ["h2","可口","kě kǒu","adj.","enak"],
+ ["h2","夸","kuā","v.","memuji"],
+ ["h2","橘子","jú zi","n.","jeruk"],
+ ["h2","梨","lí","n.","pir"],
+ ["h3","炒","chǎo","v.","tumis"],
+ ["h3","煮","zhǔ","v.","rebus"],
+ ["h3","油炸","yóu zhá","v.","goreng (banyak minyak)"],
+ ["h3","切","qiē","v.","potong, iris"],
+ ["h3","丝","sī","n.","tipis dan panjang (irisan)"],
+ ["h3","搅拌","jiǎo bàn","v.","aduk, campur"],
+ ["h4","均匀","jūn yún","adj.","merata"],
+ ["h4","原料","yuán liào","n.","bahan baku, bahan mentah"],
+ ["h4","擀","gǎn","v.","menggiling (adonan)"],
+ ["h4","薄","báo","adj.","tipis"],
+ ["h4","折叠","zhé dié","v.","lipat"],
+ ["h4","透明","tòu míng","adj.","transparan"],
+ ["h5","淋","lín","v.","membasahi, menciprati"],
+ ["h5","圈","quān","n.","lingkaran"],
+ ["h5","烫","tàng","v./adj.","panas (terlalu panas, melepuhkan)"],
+ ["h5","盖","gài","v./n.","menutup; penutup"],
+ ["h5","预防","yù fáng","v.","mencegah"],
+ ["h5","糊","hú","v.","hangus"],
+ ["h6","文火","wén huǒ","n.","api kecil"],
+ ["h6","焦","jiāo","adj.","hangus, gosong"],
+ ["h6","闻","wén","v.","mencium (bau)"],
+ ["h6","趁","chèn","prep.","selagi, mumpung"],
+ ["h6","醋","cù","n.","cuka"],
+ ["h6","嫩","nèn","adj.","lembut, empuk, muda"],
+ ["h7","特色","tè sè","n.","karakteristik, kekhasan"],
+ ["h7","痰","tán","n.","dahak, lendir"],
+ ["h7","平安","píng ān","adj.","aman, selamat"],
+ ["h7","养生","yǎng shēng","v.","menjaga kesehatan"],
+ ["ex","零食","líng shí","n.","camilan"],
+ ["ex","冰激凌","bīng jī líng","n.","es krim"],
+ ["ex","酱油","jiàng yóu","n.","kecap asin"],
+ ["ex","开水","kāi shuǐ","n.","air mendidih, air matang"],
+ ["ex","点心","diǎn xin","n.","kudapan, dimsum"],
+ ["ex","营养","yíng yǎng","n.","gizi, nutrisi"],
+ ["ex","口味","kǒu wèi","n.","selera, cita rasa"],
+ ["ex","胃口","wèi kǒu","n.","nafsu makan"],
+ ["ex","淡","dàn","adj.","tawar, hambar, pucat"],
+ ["ex","臭","chòu","adj.","bau busuk"],
+ ["ex","软","ruǎn","adj.","lembut, empuk"],
+ ["ex","过期","guò qī","v.","kedaluwarsa"]
+];
+var W=RAW.map(function(r,i){return{id:i,g:r[0],h:r[1],p:r[2],pos:r[3],m:r[4]}});
+var SENT=[
+ {t:["龙井茶是绿茶,冲泡三四遍后颜色和味道就都变","了。"],a:"淡",tr:"Longjing adalah teh hijau. Setelah diseduh tiga-empat kali, warna dan rasanya menjadi tawar."},
+ {t:["这种鲜牛奶保质期只有4天,这袋已经","好几天了。"],a:"过期",tr:"Susu segar ini masa simpannya hanya 4 hari, kantong yang ini sudah kedaluwarsa beberapa hari."},
+ {t:["你下班时顺路带点儿","吧,明天去公园玩儿丽丽肯定会要的。"],a:"零食",tr:"Waktu pulang kerja, sekalian bawakan sedikit camilan ya. Besok kalau main ke taman, Lili pasti mau."},
+ {t:["湖南长沙当地有种用豆腐制作的美食,看上去黑黑的,闻着也有股","味,但吃起来味道棒极了。"],a:"臭",tr:"Di Changsha, Hunan, ada makanan dari tahu yang tampak hitam dan baunya agak busuk, tetapi rasanya luar biasa enak."}
+];
+var SENT_CHIPS=["零食","冰激凌","酱油","醋","开水","点心","营养","口味","胃口","淡","臭","软","嫩","过期"];
+
+/* ---------- Helpers ---------- */
+var $=function(s,r){return(r||document).querySelector(s)};
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+function store(k,v){try{if(v===undefined){var r=localStorage.getItem(k);return r?JSON.parse(r):null}localStorage.setItem(k,JSON.stringify(v))}catch(e){return null}}
+var known=store("hsk5b19-known")||[];
+var knownSet={};known.forEach(function(i){knownSet[i]=1});
+function setKnown(id,on){if(on)knownSet[id]=1;else delete knownSet[id];store("hsk5b19-known",Object.keys(knownSet).map(Number));progress()}
+function progress(){var n=Object.keys(knownSet).length;$("#pbar").style.width=(n/W.length*100)+"%";$("#ptxt").textContent=n+" dari "+W.length+" kata dikuasai"}
+function pool(g){return g==="all"?W:W.filter(function(w){return w.g===g})}
+function groupSelect(id,cur){return '<label class="f">Materi<select id="'+id+'"><option value="all">Semua kata ('+W.length+')</option>'+GROUPS.map(function(g){return'<option value="'+g.id+'"'+(g.id===cur?" selected":"")+'>'+g.name+' ('+pool(g.id).length+')</option>'}).join("")+'</select></label>'}
+function speak(t){try{var u=new SpeechSynthesisUtterance(t);u.lang="zh-CN";u.rate=.85;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}}
+var canSpeak=(function(){try{return"speechSynthesis"in window}catch(e){return false}})();
+function spk(h){return canSpeak?' <button class="btn" data-say="'+esc(h)+'" aria-label="Dengarkan">🔊 Dengar</button>':""}
+function bindSay(r){r.querySelectorAll("[data-say]").forEach(function(b){b.onclick=function(e){e.stopPropagation();speak(b.getAttribute("data-say"))}})}
+
+/* pinyin forms */
+var TONES={ā:["a",1],á:["a",2],ǎ:["a",3],à:["a",4],ē:["e",1],é:["e",2],ě:["e",3],è:["e",4],ī:["i",1],í:["i",2],ǐ:["i",3],ì:["i",4],ō:["o",1],ó:["o",2],ǒ:["o",3],ò:["o",4],ū:["u",1],ú:["u",2],ǔ:["u",3],ù:["u",4],ǖ:["ü",1],ǘ:["ü",2],ǚ:["ü",3],ǜ:["ü",4]};
+function pyForms(p){var marked="",num="",plain="";p.split(" ").forEach(function(s){var tone=5,base="";for(var i=0;i<s.length;i++){var c=s[i];if(TONES[c]){base+=TONES[c][0];tone=TONES[c][1]}else base+=c}marked+=s;num+=base+(tone<5?tone:"");plain+=base});return{marked:marked,num:num,plain:plain}}
+function normIn(s){return s.toLowerCase().replace(/\s+/g,"").replace(/v/g,"ü").replace(/u:/g,"ü").replace(/[0-5]/g,function(d){return d})}
+function pyNoNum(s){return s.replace(/[0-5]/g,"")}
+
+/* ---------- Views ---------- */
+var view="belajar", app=$("#app");
+var tabs=$("#tabs");
+tabs.addEventListener("click",function(e){var b=e.target.closest("button");if(b)go(b.dataset.v)});
+function go(v){view=v;try{history.replaceState(null,"","#"+v)}catch(e){}
+  tabs.querySelectorAll("button").forEach(function(b){b.setAttribute("aria-selected",b.dataset.v===v)});
+  ({belajar:vLearn,kuis:vQuiz,pinyin:vPinyin,kalimat:vSent,daftar:vList})[v]()}
+
+/* Kartu belajar */
+var L={g:"all",deck:[],i:0,flip:false,rev:false,onlyNew:false};
+function vLearn(){
+  function build(){var p=pool(L.g);if(L.onlyNew)p=p.filter(function(w){return!knownSet[w.id]});L.deck=p;L.i=0;L.flip=false}
+  if(!L.deck.length)build();
+  function draw(){
+    var w=L.deck[L.i];
+    var body;
+    if(!w){body='<div class="card flash" style="cursor:default"><div class="hz" style="font-size:40px">全部掌握!</div><div class="mean">Semua kata di materi ini sudah ditandai hafal. Matikan "Hanya yang belum hafal" untuk mengulang.</div></div>'}
+    else{
+      var front=L.rev?'<div class="mean" style="font-size:24px">'+esc(w.m)+'</div><span class="pos">'+esc(w.pos)+'</span>':'<div class="hz">'+esc(w.h)+'</div>';
+      var back=L.rev?'<div class="hz">'+esc(w.h)+'</div><div class="py">'+esc(w.p)+'</div>':'<div class="py">'+esc(w.p)+'</div><span class="pos">'+esc(w.pos)+'</span><div class="mean">'+esc(w.m)+'</div>';
+      body='<button class="card flash" id="fc" aria-label="Balik kartu">'+(L.flip?back:front)+'<div class="hint">'+(L.flip?"":"Ketuk kartu untuk melihat jawaban")+'</div></button>';
+    }
+    app.innerHTML='<div class="gap"><div class="row">'+groupSelect("lg",L.g)+
+      '<label class="f" style="flex-direction:row;align-items:center;gap:8px;margin-top:18px"><input type="checkbox" id="lnew"'+(L.onlyNew?" checked":"")+'> Hanya yang belum hafal</label>'+
+      '<label class="f" style="flex-direction:row;align-items:center;gap:8px;margin-top:18px"><input type="checkbox" id="lrev"'+(L.rev?" checked":"")+'> Mulai dari arti</label></div>'+
+      body+
+      '<div class="row between"><span class="count">'+(w?(L.i+1)+" / "+L.deck.length:"")+'</span><span class="row">'+(w?'<span class="count">'+(knownSet[w.id]?"✓ sudah hafal":"belum hafal")+'</span>':"")+(w?spk(w.h):"")+'</span></div>'+
+      '<div class="row"><button class="btn" id="lp">← Sebelumnya</button><button class="btn bad" id="lno"'+(w?"":" disabled")+'>Belum hafal</button><button class="btn good" id="lok"'+(w?"":" disabled")+'>Hafal ✓</button><button class="btn" id="ln">Berikutnya →</button><button class="btn" id="lsh">Acak</button></div>'+
+      '<p class="note">Pintasan keyboard: spasi untuk membalik kartu, panah kiri dan kanan untuk pindah kartu.</p></div>';
+    $("#lg").onchange=function(e){L.g=e.target.value;build();draw()};
+    $("#lnew").onchange=function(e){L.onlyNew=e.target.checked;build();draw()};
+    $("#lrev").onchange=function(e){L.rev=e.target.checked;L.flip=false;draw()};
+    if($("#fc"))$("#fc").onclick=function(){L.flip=!L.flip;draw()};
+    $("#ln").onclick=next;$("#lp").onclick=function(){if(L.deck.length){L.i=(L.i-1+L.deck.length)%L.deck.length;L.flip=false;draw()}};
+    $("#lsh").onclick=function(){L.deck=shuffle(L.deck);L.i=0;L.flip=false;draw()};
+    if(w){$("#lok").onclick=function(){setKnown(w.id,true);next()};$("#lno").onclick=function(){setKnown(w.id,false);next()}}
+    bindSay(app);
+  }
+  function next(){if(L.deck.length){L.i=(L.i+1)%L.deck.length;L.flip=false;draw()}}
+  vLearn.key=function(e){if(e.key===" "){e.preventDefault();if(L.deck.length){L.flip=!L.flip;draw()}}else if(e.key==="ArrowRight")next();else if(e.key==="ArrowLeft"){var b=$("#lp");b&&b.click()}};
+  draw();
+}
+document.addEventListener("keydown",function(e){if(view==="belajar"&&!/INPUT|SELECT|TEXTAREA/.test(e.target.tagName)&&vLearn.key)vLearn.key(e)});
+
+/* Kuis */
+var Q={g:"all",mode:"h2m",n:10,items:null,i:0,score:0,wrong:[],done:false,answered:false};
+var MODES={h2m:"Hanzi → Arti",m2h:"Arti → Hanzi",p2h:"Pinyin → Hanzi",h2p:"Hanzi → Pinyin"};
+function vQuiz(){
+  if(!Q.items){setup();return}
+  if(Q.done){result();return}
+  var w=Q.items[Q.i], opts=Q.opts[Q.i], m=Q.mode;
+  var prompt,optHz=(m==="m2h"||m==="p2h");
+  if(m==="h2m"||m==="h2p")prompt='<div class="hz">'+esc(w.h)+'</div><div class="small">'+(m==="h2m"?"Apa arti kata ini?":"Bagaimana pinyin kata ini?")+'</div>';
+  else if(m==="m2h")prompt='<div class="big">'+esc(w.m)+'</div><span class="small">'+esc(w.pos)+' · pilih hanzi yang tepat</span>';
+  else prompt='<div class="big" style="color:var(--ink)">'+esc(w.p)+'</div><span class="small">Pilih hanzi yang tepat</span>';
+  function label(o){return m==="h2m"?o.m:m==="h2p"?o.p:o.h}
+  app.innerHTML='<div class="gap"><div class="row between"><span class="count">Soal '+(Q.i+1)+' dari '+Q.items.length+'</span><span class="count">Skor '+Q.score+'</span></div>'+
+   '<div class="bar"><i style="width:'+(Q.i/Q.items.length*100)+'%"></i></div>'+
+   '<div class="card"><div class="q-prompt">'+prompt+'</div><div class="opts" id="opts">'+opts.map(function(o,k){return'<button class="opt'+(optHz?" hz":"")+'" data-k="'+k+'">'+esc(label(o))+'</button>'}).join("")+'</div><div class="fb" id="fb" aria-live="polite"></div></div>'+
+   '<div class="row between"><button class="btn" id="qx">Hentikan kuis</button><span class="row">'+spk(w.h)+'<button class="btn primary" id="qn" disabled>'+(Q.i+1===Q.items.length?"Lihat hasil":"Lanjut →")+'</button></span></div></div>';
+  bindSay(app);
+  $("#qx").onclick=function(){Q.items=null;vQuiz()};
+  $("#qn").onclick=function(){if(Q.i+1>=Q.items.length){Q.done=true}else Q.i++;Q.answered=false;vQuiz()};
+  $("#opts").onclick=function(e){
+    var b=e.target.closest(".opt");if(!b||Q.answered)return;Q.answered=true;
+    var o=opts[+b.dataset.k],ok=o.id===w.id;
+    document.querySelectorAll(".opt").forEach(function(x){x.disabled=true;if(opts[+x.dataset.k].id===w.id)x.classList.add("right")});
+    if(ok){Q.score++;setKnown(w.id,true)}else{b.classList.add("wrong");Q.wrong.push(w);setKnown(w.id,false)}
+    var fb=$("#fb");fb.className="fb "+(ok?"ok":"no");
+    fb.innerHTML=(ok?"<b>Benar.</b> ":"<b>Belum tepat.</b> ")+'<span class="hz">'+esc(w.h)+"</span> · "+esc(w.p)+" · "+esc(w.pos)+" "+esc(w.m);
+    $("#qn").disabled=false;$("#qn").focus();
+  };
+  function setup(){}
+}
+function setup(){
+  app.innerHTML='<div class="card gap"><div class="sn">Atur kuis</div><div class="row">'+groupSelect("qg",Q.g)+
+   '<label class="f">Jenis soal<select id="qm">'+Object.keys(MODES).map(function(k){return'<option value="'+k+'"'+(k===Q.mode?" selected":"")+'>'+MODES[k]+'</option>'}).join("")+'</select></label>'+
+   '<label class="f">Jumlah soal<select id="qc">'+[10,20,0].map(function(n){return'<option value="'+n+'"'+(n===Q.n?" selected":"")+'>'+(n||"Semua")+'</option>'}).join("")+'</select></label></div>'+
+   '<div><button class="btn primary" id="qgo">Mulai kuis</button></div><p class="note">Jawaban benar otomatis menandai kata sebagai dikuasai. Jawaban salah mengembalikan kata ke daftar belum hafal.</p></div>';
+  $("#qgo").onclick=function(){
+    Q.g=$("#qg").value;Q.mode=$("#qm").value;Q.n=+$("#qc").value;start(shuffle(pool(Q.g)))};
+}
+function start(list){
+  if(list.length<4){app.innerHTML='<div class="card">Materi ini kurang dari 4 kata, pilih materi yang lebih banyak.</div>';return}
+  var n=Q.n&&Q.n<list.length?Q.n:list.length;
+  Q.items=list.slice(0,n);Q.i=0;Q.score=0;Q.wrong=[];Q.done=false;Q.answered=false;
+  var all=W;
+  Q.opts=Q.items.map(function(w){
+    var same=shuffle(all.filter(function(x){return x.id!==w.id&&x.pos===w.pos&&x.g!==undefined}));
+    var other=shuffle(all.filter(function(x){return x.id!==w.id&&x.pos!==w.pos}));
+    var d=same.concat(other).slice(0,3);
+    return shuffle(d.concat([w]));
+  });
+  vQuiz();
+}
+function result(){
+  var n=Q.items.length,pct=Math.round(Q.score/n*100);
+  var msg=pct===100?"Sempurna. Semua kata dijawab benar.":pct>=80?"Bagus. Tinggal beberapa kata lagi.":pct>=60?"Cukup baik. Ulangi kata yang salah.":"Masih perlu latihan. Ulangi dengan kartu belajar dulu.";
+  app.innerHTML='<div class="card gap" style="text-align:center"><div class="sn">Hasil kuis · '+MODES[Q.mode]+'</div><div class="score">'+Q.score+' / '+n+'</div><div>'+msg+'</div></div>'+
+   (Q.wrong.length?'<div class="sp"></div><div class="card gap"><div class="sn">Kata yang perlu diulang ('+Q.wrong.length+')</div><ul class="plain">'+Q.wrong.map(function(w){return'<li class="miss"><span class="hz">'+esc(w.h)+'</span><span style="color:var(--ink);font-weight:500">'+esc(w.p)+'</span><span>'+esc(w.m)+'</span></li>'}).join("")+'</ul></div>':"")+
+   '<div class="sp"></div><div class="row">'+(Q.wrong.length?'<button class="btn primary" id="rw">Ulangi yang salah</button>':"")+'<button class="btn'+(Q.wrong.length?"":" primary")+'" id="ra">Kuis baru</button></div>';
+  var rw=$("#rw");if(rw)rw.onclick=function(){var l=shuffle(Q.wrong);var old=Q.n;Q.n=0;start(l);Q.n=old};
+  $("#ra").onclick=function(){Q.items=null;setup()};
+}
+var _vQuiz=vQuiz;vQuiz=function(){if(!Q.items)setup();else _vQuiz()};
+
+/* Ketik pinyin */
+var P={g:"all",items:null,i:0,ok:0,answered:false};
+function vPinyin(){
+  if(!P.items){
+    app.innerHTML='<div class="card gap"><div class="sn">Ketik pinyin dari hanzi</div><div class="row">'+groupSelect("pg",P.g)+'</div>'+
+     '<p class="note" style="margin-top:0">Boleh ditulis dengan tanda nada (jiā xiāng), angka nada (jia1 xiang1), atau tanpa nada (jiaxiang). Spasi diabaikan. Gunakan v untuk ü. Nada yang benar mendapat nilai penuh, tanpa nada dihitung setengah benar.</p>'+
+     '<div><button class="btn primary" id="pgo">Mulai latihan</button></div></div>';
+    $("#pgo").onclick=function(){P.g=$("#pg").value;P.items=shuffle(pool(P.g));P.i=0;P.ok=0;P.answered=false;vPinyin()};return;
+  }
+  if(P.i>=P.items.length){
+    app.innerHTML='<div class="card gap" style="text-align:center"><div class="sn">Selesai</div><div class="score">'+P.ok+' / '+P.items.length+'</div><div>jawaban dengan nada yang benar</div></div><div class="sp"></div><div class="row"><button class="btn primary" id="pr">Ulangi</button></div>';
+    $("#pr").onclick=function(){P.items=null;vPinyin()};return;
+  }
+  var w=P.items[P.i];
+  app.innerHTML='<div class="gap"><div class="row between"><span class="count">Kata '+(P.i+1)+' dari '+P.items.length+'</span><span class="count">Nada benar: '+P.ok+'</span></div><div class="bar"><i style="width:'+(P.i/P.items.length*100)+'%"></i></div>'+
+   '<div class="card"><div class="q-prompt"><div class="hz">'+esc(w.h)+'</div><div class="small">'+esc(w.pos)+' · '+esc(w.m)+'</div></div>'+
+   '<form id="pf" class="row" style="margin-top:12px;flex-wrap:nowrap"><input type="text" id="pi" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Ketik pinyin" aria-label="Jawaban pinyin" style="flex:1;font-size:18px"><button class="btn primary" id="pb" type="submit">Periksa</button></form>'+
+   '<div class="fb" id="fb" aria-live="polite"></div></div>'+
+   '<div class="row between"><button class="btn" id="px">Selesai</button><span class="row">'+spk(w.h)+'<button class="btn" id="ps">Lewati</button></span></div></div>';
+  bindSay(app);var inp=$("#pi");inp.focus();
+  $("#px").onclick=function(){P.items=null;vPinyin()};
+  $("#ps").onclick=function(){setKnown(w.id,false);P.i++;P.answered=false;vPinyin()};
+  $("#pf").onsubmit=function(e){
+    e.preventDefault();
+    if(P.answered){P.i++;P.answered=false;vPinyin();return}
+    var v=normIn(inp.value);if(!v)return;
+    var f=pyForms(w.p),fb=$("#fb"),exact=(v===f.marked||v===f.num),plain=(v===f.plain);
+    P.answered=true;inp.disabled=true;$("#pb").textContent="Lanjut →";
+    var ans='<span class="hz">'+esc(w.h)+'</span> '+esc(w.p)+' ('+esc(f.num)+')';
+    if(exact){P.ok++;fb.className="fb ok";fb.innerHTML="<b>Benar.</b> "+ans;setKnown(w.id,true)}
+    else if(plain){fb.className="fb mid";fb.innerHTML="<b>Huruf benar, nada belum.</b> Jawaban lengkap: "+ans}
+    else{fb.className="fb no";fb.innerHTML="<b>Belum tepat.</b> Jawaban: "+ans;setKnown(w.id,false)}
+    $("#pb").focus();
+  };
+}
+
+/* Isi kalimat */
+var S={i:0,picked:null,checked:false,score:0,used:{}};
+function vSent(){
+  if(S.i>=SENT.length){
+    app.innerHTML='<div class="card gap" style="text-align:center"><div class="sn">做一做 · selesai</div><div class="score">'+S.score+' / '+SENT.length+'</div><div>jawaban benar pada percobaan pertama</div></div><div class="sp"></div><div class="row"><button class="btn primary" id="sr">Ulangi</button></div>';
+    $("#sr").onclick=function(){S={i:0,picked:null,checked:false,score:0,used:{}};vSent()};return;
+  }
+  var s=SENT[S.i];
+  var blank='<span class="blank'+(S.checked?(S.picked===s.a?" right":" wrong"):"")+'">'+(S.picked?esc(S.picked):"&nbsp;&nbsp;&nbsp;&nbsp;")+'</span>';
+  app.innerHTML='<div class="gap"><div class="sn">做一做 · pilih kata yang cocok dari daftar perluasan</div><div class="count">Soal '+(S.i+1)+' dari '+SENT.length+'</div>'+
+   '<div class="card"><div class="sent">'+esc(s.t[0])+blank+esc(s.t[1])+'</div>'+
+   '<div class="chips" id="chips">'+SENT_CHIPS.map(function(c){var py=pyForms(W.filter(function(x){return x.h===c})[0].p);return'<button class="chip'+(S.picked===c?" sel":"")+'" data-c="'+c+'"'+(S.checked?" disabled":"")+'>'+c+'</button>'}).join("")+'</div>'+
+   '<div class="fb" id="fb" aria-live="polite">'+(S.checked?"":"")+'</div></div>'+
+   '<div class="row"><button class="btn primary" id="sc"'+(S.picked&&!S.checked?"":" disabled")+'>Periksa</button><button class="btn" id="sn2"'+(S.checked?"":" disabled")+'>'+(S.i+1===SENT.length?"Lihat hasil":"Soal berikutnya →")+'</button></div></div>';
+  var fb=$("#fb");
+  if(S.checked){var ok=S.picked===s.a,wd=W.filter(function(x){return x.h===s.a})[0];
+    fb.className="fb "+(ok?"ok":"no");
+    fb.innerHTML=(ok?"<b>Benar.</b> ":"<b>Jawaban yang tepat: "+esc(s.a)+" ("+esc(wd.p)+").</b> ")+esc(s.tr)}
+  $("#chips").onclick=function(e){var b=e.target.closest(".chip");if(!b||S.checked)return;S.picked=b.dataset.c;vSent()};
+  $("#sc").onclick=function(){S.checked=true;if(S.picked===s.a)S.score++;if(S.picked===s.a){var w=W.filter(function(x){return x.h===s.a})[0];setKnown(w.id,true)}vSent()};
+  $("#sn2").onclick=function(){S.i++;S.picked=null;S.checked=false;vSent()};
+}
+
+/* Daftar kata */
+var D={g:"all",q:""};
+function vList(){
+  app.innerHTML='<div class="gap"><div class="row">'+groupSelect("dg",D.g)+'<label class="f" style="flex:1;min-width:160px">Cari<input type="text" id="dq" placeholder="hanzi, pinyin, atau arti" value="'+esc(D.q)+'"></label></div><div id="dt"></div>'+
+   '<p class="note">Kata di bagian Perluasan (饮食2) berasal dari tabel HSK 5 pada halaman latihan. Artinya ditambahkan sebagai bantuan belajar. Pada daftar asli, 闻 ditulis sebagai kata sifat, 趁 dan 醋 juga kurang tepat; di sini kelas katanya dikoreksi menjadi kata kerja, preposisi, dan kata benda.</p></div>';
+  function rows(){
+    var q=D.q.trim().toLowerCase();
+    var l=pool(D.g).filter(function(w){return!q||(w.h+w.p+pyForms(w.p).plain+w.m).toLowerCase().indexOf(q)>-1});
+    $("#dt").innerHTML='<div class="tw"><table><thead><tr><th>Hanzi</th><th>Pinyin</th><th>Kelas</th><th>Arti</th><th>Hafal</th></tr></thead><tbody>'+
+      (l.length?l.map(function(w){return'<tr><td class="h">'+esc(w.h)+'</td><td class="p">'+esc(w.p.replace(/ /g,""))+'</td><td>'+esc(w.pos)+'</td><td>'+esc(w.m)+'</td><td><span class="dot'+(knownSet[w.id]?" on":"")+'" title="'+(knownSet[w.id]?"sudah hafal":"belum hafal")+'"></span></td></tr>'}).join(""):'<tr><td colspan="5">Tidak ada kata yang cocok.</td></tr>')+'</tbody></table></div>';
+  }
+  $("#dg").onchange=function(e){D.g=e.target.value;rows()};
+  $("#dq").oninput=function(e){D.q=e.target.value;rows()};
+  rows();
+}
+
+/* Boot */
+progress();
+var h=(location.hash||"").replace("#","");
+go(["belajar","kuis","pinyin","kalimat","daftar"].indexOf(h)>-1?h:"belajar");
+</script>
+
+</body></html>
